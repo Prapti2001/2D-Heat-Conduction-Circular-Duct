@@ -90,3 +90,10 @@ Note: The heat-transfer values for the three grid sizes are supplied in the scri
 - Python implementation of the finite difference solution.
 - Temperature distribution and isotherm visualizations.
 - Numerical heat-transfer and grid-refinement analysis.
+
+
+### Full-Domain Temperature Distribution
+
+The following contour plot illustrates the steady-state temperature distribution across the square domain. Isotherms represent lines of constant temperature, showing how heat transfers from the hot circular duct towards the cooler outer boundaries.
+
+![Temperature Distribution with Isotherms](2DSSSquareDomainCircularDuctTemperatureDistribution.png)
